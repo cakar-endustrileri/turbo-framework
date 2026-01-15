@@ -1,0 +1,6 @@
+tr/com/cakar/endustrileri/turbo/reflections/packages/scanner/PackageScanner.class
+tr/com/cakar/endustrileri/turbo/reflections/packages/actions/ClassResourceFilter.class
+tr/com/cakar/endustrileri/turbo/reflections/classes/ClassManager.class
+tr/com/cakar/endustrileri/turbo/reflections/classes/ClassManagerImpl.class
+tr/com/cakar/endustrileri/turbo/reflections/packages/PackageManager.class
+tr/com/cakar/endustrileri/turbo/reflections/packages/PackageManagerImpl.class

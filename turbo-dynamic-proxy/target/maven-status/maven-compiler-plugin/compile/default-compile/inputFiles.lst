@@ -1,0 +1,17 @@
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/compiler/code/SourceCode.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/info/FunctionInfo.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/info/VariableInfo.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/RealInstanceProxyTemplate.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/dynamicproxy/ProxyExchange.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/ProxyAsInstanceTemplate.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/util/ProxyMethodUtils.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/util/ProxyGeneratorUtils.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/info/MethodInfo.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/builder/DynamicProxyBuilder.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/compiler/code/ByteCode.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/compiler/FastCompiler.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/SimpleProxyTemplate.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/info/ConstructorInfo.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/dynamicproxy/ProxyAction.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/info/ConstructorTemplate.java
+/Users/ycakar/cakar-industries/dev/workspace/turbo-framework/turbo-dynamic-proxy/src/main/java/tr/com/cakar/endustrileri/turbo/template/AbstractProxyTemplate.java

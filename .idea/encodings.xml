@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/turbo-context/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-context/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-dynamic-proxy/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-dynamic-proxy/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-reflections/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-reflections/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-rest/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-rest/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-utils/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turbo-utils/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turo-rest/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/turo-rest/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
